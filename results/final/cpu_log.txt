@@ -1,0 +1,541 @@
+Generator: 1.0.0
+Seed: 2026
+RadioML: b29ccc25b00d0718cd3b70ffa9158662ec83f6d9b63ffd845c7bcbe3b3096e8c
+============================================================
+RF SIGNAL PROCESSING BENCHMARK
+============================================================
+Target: cpu
+Mode: final
+Tag: c2eeb297bd5455afa61258790c384830a98725c07a4f059f63ba8f6f8893a729
+OS: Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43
+Python: 3.11.18 (main, Dec 15 2026, 20:41:01) [Clang 23.1.3 ]
+GIL: True
+Physical Core: 12
+Logical Core: 24
+RAM GiB: 7.610317230224609
+jit_loop 445.54997 ms
+jit_par 488.98501 ms
+
+============================================================
+Operasi: fft
+Jumlah sampel: 10000
+============================================================
+first    metode=par    p=1 run=0 waktu=0.34406 ms error=1.479e-07
+first    metode=par    p=8 run=0 waktu=0.11180 ms error=1.479e-07
+first    metode=par    p=4 run=0 waktu=0.14517 ms error=1.479e-07
+first    metode=par    p=2 run=0 waktu=0.09543 ms error=1.479e-07
+first    metode=numpy  p=1 run=0 waktu=0.29847 ms error=2.524e-08
+warmup   metode=par    p=1 run=0 waktu=0.41583 ms error=1.479e-07
+warmup   metode=numpy  p=1 run=0 waktu=0.15828 ms error=2.524e-08
+warmup   metode=par    p=4 run=0 waktu=0.10077 ms error=1.479e-07
+warmup   metode=par    p=2 run=0 waktu=0.08574 ms error=1.479e-07
+warmup   metode=par    p=8 run=0 waktu=0.09388 ms error=1.479e-07
+run      metode=numpy  p=1 run=1 waktu=0.15211 ms error=2.524e-08
+run      metode=par    p=4 run=1 waktu=0.08464 ms error=1.479e-07
+run      metode=par    p=1 run=1 waktu=0.08113 ms error=1.479e-07
+run      metode=par    p=2 run=1 waktu=0.08012 ms error=1.479e-07
+run      metode=par    p=8 run=1 waktu=0.15793 ms error=1.479e-07
+run      metode=par    p=1 run=2 waktu=0.10977 ms error=1.479e-07
+run      metode=par    p=4 run=2 waktu=0.08282 ms error=1.479e-07
+run      metode=par    p=2 run=2 waktu=0.08885 ms error=1.479e-07
+run      metode=numpy  p=1 run=2 waktu=0.14324 ms error=2.524e-08
+run      metode=par    p=8 run=2 waktu=0.08519 ms error=1.479e-07
+run      metode=par    p=2 run=3 waktu=0.08087 ms error=1.479e-07
+run      metode=par    p=4 run=3 waktu=0.08113 ms error=1.479e-07
+run      metode=par    p=8 run=3 waktu=0.15395 ms error=1.479e-07
+run      metode=numpy  p=1 run=3 waktu=0.15285 ms error=2.524e-08
+run      metode=par    p=1 run=3 waktu=0.09308 ms error=1.479e-07
+run      metode=par    p=2 run=4 waktu=0.08394 ms error=1.479e-07
+run      metode=par    p=1 run=4 waktu=0.08017 ms error=1.479e-07
+run      metode=numpy  p=1 run=4 waktu=0.17375 ms error=2.524e-08
+run      metode=par    p=4 run=4 waktu=0.09232 ms error=1.479e-07
+run      metode=par    p=8 run=4 waktu=0.08227 ms error=1.479e-07
+run      metode=par    p=4 run=5 waktu=0.08001 ms error=1.479e-07
+run      metode=par    p=2 run=5 waktu=0.08019 ms error=1.479e-07
+run      metode=par    p=1 run=5 waktu=0.08003 ms error=1.479e-07
+run      metode=par    p=8 run=5 waktu=0.10998 ms error=1.479e-07
+run      metode=numpy  p=1 run=5 waktu=0.14634 ms error=2.524e-08
+LOLOS fft 10000
+
+============================================================
+Operasi: batch
+Jumlah sampel: 10000
+============================================================
+first    metode=par    p=4 run=0 waktu=1.36001 ms error=1.250e-07
+first    metode=par    p=1 run=0 waktu=0.05820 ms error=1.250e-07
+first    metode=par    p=8 run=0 waktu=0.18145 ms error=1.250e-07
+first    metode=numpy  p=1 run=0 waktu=0.09356 ms error=2.563e-08
+first    metode=par    p=2 run=0 waktu=0.16599 ms error=1.250e-07
+warmup   metode=par    p=2 run=0 waktu=0.12319 ms error=1.250e-07
+warmup   metode=par    p=1 run=0 waktu=0.05246 ms error=1.250e-07
+warmup   metode=par    p=4 run=0 waktu=0.18778 ms error=1.250e-07
+warmup   metode=numpy  p=1 run=0 waktu=0.09491 ms error=2.563e-08
+warmup   metode=par    p=8 run=0 waktu=0.22719 ms error=1.250e-07
+run      metode=par    p=8 run=1 waktu=0.22906 ms error=1.250e-07
+run      metode=numpy  p=1 run=1 waktu=0.09597 ms error=2.563e-08
+run      metode=par    p=1 run=1 waktu=0.05574 ms error=1.250e-07
+run      metode=par    p=4 run=1 waktu=0.13547 ms error=1.250e-07
+run      metode=par    p=2 run=1 waktu=0.11364 ms error=1.250e-07
+run      metode=par    p=2 run=2 waktu=0.09348 ms error=1.250e-07
+run      metode=par    p=1 run=2 waktu=0.05173 ms error=1.250e-07
+run      metode=numpy  p=1 run=2 waktu=0.09045 ms error=2.563e-08
+run      metode=par    p=8 run=2 waktu=0.14680 ms error=1.250e-07
+run      metode=par    p=4 run=2 waktu=0.12075 ms error=1.250e-07
+run      metode=par    p=4 run=3 waktu=0.12480 ms error=1.250e-07
+run      metode=par    p=1 run=3 waktu=0.05451 ms error=1.250e-07
+run      metode=numpy  p=1 run=3 waktu=0.08888 ms error=2.563e-08
+run      metode=par    p=8 run=3 waktu=0.15637 ms error=1.250e-07
+run      metode=par    p=2 run=3 waktu=0.10298 ms error=1.250e-07
+run      metode=par    p=4 run=4 waktu=0.14436 ms error=1.250e-07
+run      metode=par    p=2 run=4 waktu=0.09963 ms error=1.250e-07
+run      metode=par    p=1 run=4 waktu=0.05733 ms error=1.250e-07
+run      metode=numpy  p=1 run=4 waktu=0.09036 ms error=2.563e-08
+run      metode=par    p=8 run=4 waktu=0.13878 ms error=1.250e-07
+run      metode=par    p=2 run=5 waktu=0.33004 ms error=1.250e-07
+run      metode=numpy  p=1 run=5 waktu=0.14299 ms error=2.563e-08
+run      metode=par    p=1 run=5 waktu=0.05931 ms error=1.250e-07
+run      metode=par    p=4 run=5 waktu=0.12097 ms error=1.250e-07
+run      metode=par    p=8 run=5 waktu=0.22049 ms error=1.250e-07
+LOLOS batch 10000
+
+============================================================
+Operasi: corr
+Jumlah sampel: 10000
+============================================================
+first    metode=par    p=2 run=0 waktu=1.36747 ms error=1.913e-07
+first    metode=par    p=8 run=0 waktu=1.40924 ms error=1.913e-07
+first    metode=par    p=1 run=0 waktu=2.13434 ms error=1.913e-07
+first    metode=par    p=4 run=0 waktu=1.84049 ms error=1.913e-07
+first    metode=numpy  p=1 run=0 waktu=0.30307 ms error=8.294e-08
+first    metode=loop   p=1 run=0 waktu=1.21222 ms error=1.913e-07
+warmup   metode=numpy  p=1 run=0 waktu=0.29935 ms error=8.294e-08
+warmup   metode=par    p=1 run=0 waktu=2.09397 ms error=1.913e-07
+warmup   metode=par    p=2 run=0 waktu=1.32534 ms error=1.913e-07
+warmup   metode=loop   p=1 run=0 waktu=1.14735 ms error=1.913e-07
+warmup   metode=par    p=8 run=0 waktu=1.28161 ms error=1.913e-07
+warmup   metode=par    p=4 run=0 waktu=1.40411 ms error=1.913e-07
+run      metode=numpy  p=1 run=1 waktu=0.28061 ms error=8.294e-08
+run      metode=par    p=1 run=1 waktu=1.94893 ms error=1.913e-07
+run      metode=par    p=2 run=1 waktu=1.30575 ms error=1.913e-07
+run      metode=par    p=8 run=1 waktu=1.71826 ms error=1.913e-07
+run      metode=loop   p=1 run=1 waktu=1.16877 ms error=1.913e-07
+run      metode=par    p=4 run=1 waktu=1.62816 ms error=1.913e-07
+run      metode=numpy  p=1 run=2 waktu=0.27020 ms error=8.294e-08
+run      metode=par    p=1 run=2 waktu=2.07506 ms error=1.913e-07
+run      metode=par    p=4 run=2 waktu=1.41822 ms error=1.913e-07
+run      metode=par    p=2 run=2 waktu=1.31494 ms error=1.913e-07
+run      metode=par    p=8 run=2 waktu=1.36697 ms error=1.913e-07
+run      metode=loop   p=1 run=2 waktu=1.13478 ms error=1.913e-07
+run      metode=numpy  p=1 run=3 waktu=0.30623 ms error=8.294e-08
+run      metode=par    p=4 run=3 waktu=1.51647 ms error=1.913e-07
+run      metode=par    p=8 run=3 waktu=1.26458 ms error=1.913e-07
+run      metode=par    p=1 run=3 waktu=2.32770 ms error=1.913e-07
+run      metode=loop   p=1 run=3 waktu=1.13497 ms error=1.913e-07
+run      metode=par    p=2 run=3 waktu=1.47708 ms error=1.913e-07
+run      metode=loop   p=1 run=4 waktu=1.28226 ms error=1.913e-07
+run      metode=par    p=1 run=4 waktu=2.19821 ms error=1.913e-07
+run      metode=par    p=8 run=4 waktu=1.33805 ms error=1.913e-07
+run      metode=par    p=4 run=4 waktu=1.36534 ms error=1.913e-07
+run      metode=par    p=2 run=4 waktu=1.31408 ms error=1.913e-07
+run      metode=numpy  p=1 run=4 waktu=0.51563 ms error=8.294e-08
+run      metode=numpy  p=1 run=5 waktu=0.27081 ms error=8.294e-08
+run      metode=par    p=1 run=5 waktu=2.00895 ms error=1.913e-07
+run      metode=loop   p=1 run=5 waktu=1.20955 ms error=1.913e-07
+run      metode=par    p=8 run=5 waktu=1.41751 ms error=1.913e-07
+run      metode=par    p=4 run=5 waktu=1.62097 ms error=1.913e-07
+run      metode=par    p=2 run=5 waktu=1.48759 ms error=1.913e-07
+LOLOS corr 10000
+
+============================================================
+Operasi: fft
+Jumlah sampel: 100000
+============================================================
+first    metode=numpy  p=1 run=0 waktu=3.90252 ms error=2.530e-08
+first    metode=par    p=1 run=0 waktu=1.12442 ms error=1.671e-07
+first    metode=par    p=2 run=0 waktu=0.89045 ms error=1.671e-07
+first    metode=par    p=8 run=0 waktu=0.87732 ms error=1.671e-07
+first    metode=par    p=4 run=0 waktu=0.91285 ms error=1.671e-07
+warmup   metode=par    p=4 run=0 waktu=0.87256 ms error=1.671e-07
+warmup   metode=par    p=2 run=0 waktu=0.86722 ms error=1.671e-07
+warmup   metode=par    p=1 run=0 waktu=0.92740 ms error=1.671e-07
+warmup   metode=numpy  p=1 run=0 waktu=1.55805 ms error=2.530e-08
+warmup   metode=par    p=8 run=0 waktu=0.83731 ms error=1.671e-07
+run      metode=par    p=8 run=1 waktu=0.83745 ms error=1.671e-07
+run      metode=par    p=1 run=1 waktu=0.89791 ms error=1.671e-07
+run      metode=par    p=2 run=1 waktu=0.81126 ms error=1.671e-07
+run      metode=par    p=4 run=1 waktu=1.01500 ms error=1.671e-07
+run      metode=numpy  p=1 run=1 waktu=1.57617 ms error=2.530e-08
+run      metode=par    p=8 run=2 waktu=0.97636 ms error=1.671e-07
+run      metode=par    p=2 run=2 waktu=0.91012 ms error=1.671e-07
+run      metode=numpy  p=1 run=2 waktu=1.55569 ms error=2.530e-08
+run      metode=par    p=1 run=2 waktu=0.88725 ms error=1.671e-07
+run      metode=par    p=4 run=2 waktu=0.88981 ms error=1.671e-07
+run      metode=par    p=4 run=3 waktu=0.88936 ms error=1.671e-07
+run      metode=par    p=1 run=3 waktu=0.87274 ms error=1.671e-07
+run      metode=par    p=2 run=3 waktu=0.81630 ms error=1.671e-07
+run      metode=numpy  p=1 run=3 waktu=1.68920 ms error=2.530e-08
+run      metode=par    p=8 run=3 waktu=0.88098 ms error=1.671e-07
+run      metode=par    p=8 run=4 waktu=0.93193 ms error=1.671e-07
+run      metode=numpy  p=1 run=4 waktu=1.63975 ms error=2.530e-08
+run      metode=par    p=2 run=4 waktu=0.90351 ms error=1.671e-07
+run      metode=par    p=1 run=4 waktu=0.92993 ms error=1.671e-07
+run      metode=par    p=4 run=4 waktu=0.85581 ms error=1.671e-07
+run      metode=par    p=4 run=5 waktu=0.84695 ms error=1.671e-07
+run      metode=par    p=2 run=5 waktu=0.87948 ms error=1.671e-07
+run      metode=par    p=8 run=5 waktu=0.97786 ms error=1.671e-07
+run      metode=par    p=1 run=5 waktu=0.84926 ms error=1.671e-07
+run      metode=numpy  p=1 run=5 waktu=1.62479 ms error=2.530e-08
+LOLOS fft 100000
+
+============================================================
+Operasi: batch
+Jumlah sampel: 100000
+============================================================
+first    metode=par    p=1 run=0 waktu=0.44177 ms error=1.472e-07
+first    metode=par    p=8 run=0 waktu=0.84910 ms error=1.472e-07
+first    metode=par    p=2 run=0 waktu=2.08896 ms error=1.472e-07
+first    metode=par    p=4 run=0 waktu=0.55724 ms error=1.472e-07
+first    metode=numpy  p=1 run=0 waktu=0.90672 ms error=2.531e-08
+warmup   metode=par    p=4 run=0 waktu=0.50166 ms error=1.472e-07
+warmup   metode=par    p=2 run=0 waktu=0.40278 ms error=1.472e-07
+warmup   metode=par    p=1 run=0 waktu=0.52861 ms error=1.472e-07
+warmup   metode=par    p=8 run=0 waktu=0.44631 ms error=1.472e-07
+warmup   metode=numpy  p=1 run=0 waktu=0.85730 ms error=2.531e-08
+run      metode=par    p=8 run=1 waktu=0.40774 ms error=1.472e-07
+run      metode=par    p=2 run=1 waktu=0.40886 ms error=1.472e-07
+run      metode=par    p=1 run=1 waktu=0.45680 ms error=1.472e-07
+run      metode=par    p=4 run=1 waktu=0.50273 ms error=1.472e-07
+run      metode=numpy  p=1 run=1 waktu=0.93192 ms error=2.531e-08
+run      metode=numpy  p=1 run=2 waktu=0.87291 ms error=2.531e-08
+run      metode=par    p=4 run=2 waktu=0.59918 ms error=1.472e-07
+run      metode=par    p=8 run=2 waktu=0.47550 ms error=1.472e-07
+run      metode=par    p=2 run=2 waktu=0.41039 ms error=1.472e-07
+run      metode=par    p=1 run=2 waktu=0.44600 ms error=1.472e-07
+run      metode=par    p=4 run=3 waktu=0.44700 ms error=1.472e-07
+run      metode=numpy  p=1 run=3 waktu=1.17875 ms error=2.531e-08
+run      metode=par    p=8 run=3 waktu=0.39062 ms error=1.472e-07
+run      metode=par    p=2 run=3 waktu=0.39235 ms error=1.472e-07
+run      metode=par    p=1 run=3 waktu=0.45336 ms error=1.472e-07
+run      metode=par    p=8 run=4 waktu=0.38338 ms error=1.472e-07
+run      metode=par    p=4 run=4 waktu=0.50621 ms error=1.472e-07
+run      metode=par    p=2 run=4 waktu=0.36257 ms error=1.472e-07
+run      metode=numpy  p=1 run=4 waktu=0.80818 ms error=2.531e-08
+run      metode=par    p=1 run=4 waktu=0.44151 ms error=1.472e-07
+run      metode=numpy  p=1 run=5 waktu=0.82001 ms error=2.531e-08
+run      metode=par    p=4 run=5 waktu=0.58159 ms error=1.472e-07
+run      metode=par    p=8 run=5 waktu=0.44511 ms error=1.472e-07
+run      metode=par    p=2 run=5 waktu=0.52232 ms error=1.472e-07
+run      metode=par    p=1 run=5 waktu=0.47493 ms error=1.472e-07
+LOLOS batch 100000
+
+============================================================
+Operasi: corr
+Jumlah sampel: 100000
+============================================================
+first    metode=numpy  p=1 run=0 waktu=2.73313 ms error=8.295e-08
+first    metode=par    p=2 run=0 waktu=8.30017 ms error=1.947e-07
+first    metode=par    p=1 run=0 waktu=14.34582 ms error=1.947e-07
+first    metode=par    p=4 run=0 waktu=4.70368 ms error=1.947e-07
+first    metode=loop   p=1 run=0 waktu=11.79863 ms error=1.947e-07
+first    metode=par    p=8 run=0 waktu=4.39736 ms error=1.947e-07
+warmup   metode=par    p=2 run=0 waktu=7.46390 ms error=1.947e-07
+warmup   metode=par    p=1 run=0 waktu=14.45293 ms error=1.947e-07
+warmup   metode=numpy  p=1 run=0 waktu=2.85915 ms error=8.295e-08
+warmup   metode=par    p=8 run=0 waktu=4.17834 ms error=1.947e-07
+warmup   metode=par    p=4 run=0 waktu=4.16276 ms error=1.947e-07
+warmup   metode=loop   p=1 run=0 waktu=11.60676 ms error=1.947e-07
+run      metode=numpy  p=1 run=1 waktu=2.71424 ms error=8.295e-08
+run      metode=loop   p=1 run=1 waktu=11.52640 ms error=1.947e-07
+run      metode=par    p=1 run=1 waktu=14.46382 ms error=1.947e-07
+run      metode=par    p=4 run=1 waktu=4.16212 ms error=1.947e-07
+run      metode=par    p=2 run=1 waktu=7.47503 ms error=1.947e-07
+run      metode=par    p=8 run=1 waktu=4.03806 ms error=1.947e-07
+run      metode=loop   p=1 run=2 waktu=11.47153 ms error=1.947e-07
+run      metode=par    p=4 run=2 waktu=4.28927 ms error=1.947e-07
+run      metode=par    p=8 run=2 waktu=4.19990 ms error=1.947e-07
+run      metode=par    p=2 run=2 waktu=7.57314 ms error=1.947e-07
+run      metode=par    p=1 run=2 waktu=14.21396 ms error=1.947e-07
+run      metode=numpy  p=1 run=2 waktu=2.79834 ms error=8.295e-08
+run      metode=loop   p=1 run=3 waktu=11.47998 ms error=1.947e-07
+run      metode=par    p=4 run=3 waktu=4.41759 ms error=1.947e-07
+run      metode=numpy  p=1 run=3 waktu=2.69663 ms error=8.295e-08
+run      metode=par    p=8 run=3 waktu=4.24967 ms error=1.947e-07
+run      metode=par    p=2 run=3 waktu=7.47122 ms error=1.947e-07
+run      metode=par    p=1 run=3 waktu=14.28779 ms error=1.947e-07
+run      metode=par    p=1 run=4 waktu=14.39302 ms error=1.947e-07
+run      metode=par    p=2 run=4 waktu=7.57843 ms error=1.947e-07
+run      metode=par    p=4 run=4 waktu=4.36702 ms error=1.947e-07
+run      metode=loop   p=1 run=4 waktu=11.56251 ms error=1.947e-07
+run      metode=numpy  p=1 run=4 waktu=2.72322 ms error=8.295e-08
+run      metode=par    p=8 run=4 waktu=6.33056 ms error=1.947e-07
+run      metode=loop   p=1 run=5 waktu=11.56805 ms error=1.947e-07
+run      metode=par    p=4 run=5 waktu=4.58690 ms error=1.947e-07
+run      metode=par    p=1 run=5 waktu=14.24971 ms error=1.947e-07
+run      metode=par    p=2 run=5 waktu=7.44790 ms error=1.947e-07
+run      metode=par    p=8 run=5 waktu=4.18742 ms error=1.947e-07
+run      metode=numpy  p=1 run=5 waktu=2.76081 ms error=8.295e-08
+LOLOS corr 100000
+
+============================================================
+Operasi: fft
+Jumlah sampel: 1000000
+============================================================
+first    metode=par    p=8 run=0 waktu=17.82601 ms error=1.837e-07
+first    metode=numpy  p=1 run=0 waktu=44.00338 ms error=2.534e-08
+first    metode=par    p=1 run=0 waktu=12.09362 ms error=1.837e-07
+first    metode=par    p=2 run=0 waktu=11.11899 ms error=1.837e-07
+first    metode=par    p=4 run=0 waktu=10.65678 ms error=1.837e-07
+warmup   metode=numpy  p=1 run=0 waktu=34.95665 ms error=2.534e-08
+warmup   metode=par    p=1 run=0 waktu=12.60472 ms error=1.837e-07
+warmup   metode=par    p=4 run=0 waktu=12.01829 ms error=1.837e-07
+warmup   metode=par    p=2 run=0 waktu=12.10790 ms error=1.837e-07
+warmup   metode=par    p=8 run=0 waktu=11.88844 ms error=1.837e-07
+run      metode=par    p=8 run=1 waktu=11.93870 ms error=1.837e-07
+run      metode=par    p=2 run=1 waktu=12.21393 ms error=1.837e-07
+run      metode=par    p=4 run=1 waktu=11.96278 ms error=1.837e-07
+run      metode=numpy  p=1 run=1 waktu=37.61122 ms error=2.534e-08
+run      metode=par    p=1 run=1 waktu=13.13934 ms error=1.837e-07
+run      metode=par    p=4 run=2 waktu=12.13924 ms error=1.837e-07
+run      metode=par    p=8 run=2 waktu=12.42014 ms error=1.837e-07
+run      metode=par    p=1 run=2 waktu=12.06787 ms error=1.837e-07
+run      metode=par    p=2 run=2 waktu=11.78220 ms error=1.837e-07
+run      metode=numpy  p=1 run=2 waktu=35.92210 ms error=2.534e-08
+run      metode=par    p=2 run=3 waktu=13.62530 ms error=1.837e-07
+run      metode=par    p=4 run=3 waktu=14.44619 ms error=1.837e-07
+run      metode=par    p=1 run=3 waktu=13.81109 ms error=1.837e-07
+run      metode=numpy  p=1 run=3 waktu=36.15766 ms error=2.534e-08
+run      metode=par    p=8 run=3 waktu=13.35364 ms error=1.837e-07
+run      metode=par    p=2 run=4 waktu=12.23280 ms error=1.837e-07
+run      metode=par    p=1 run=4 waktu=12.13145 ms error=1.837e-07
+run      metode=numpy  p=1 run=4 waktu=37.86279 ms error=2.534e-08
+run      metode=par    p=8 run=4 waktu=13.43774 ms error=1.837e-07
+run      metode=par    p=4 run=4 waktu=11.05398 ms error=1.837e-07
+run      metode=numpy  p=1 run=5 waktu=30.74955 ms error=2.534e-08
+run      metode=par    p=1 run=5 waktu=11.85798 ms error=1.837e-07
+run      metode=par    p=2 run=5 waktu=11.82990 ms error=1.837e-07
+run      metode=par    p=4 run=5 waktu=11.66827 ms error=1.837e-07
+run      metode=par    p=8 run=5 waktu=12.01114 ms error=1.837e-07
+LOLOS fft 1000000
+
+============================================================
+Operasi: batch
+Jumlah sampel: 1000000
+============================================================
+first    metode=par    p=8 run=0 waktu=4.95665 ms error=1.668e-07
+first    metode=numpy  p=1 run=0 waktu=16.57588 ms error=2.535e-08
+first    metode=par    p=4 run=0 waktu=3.70745 ms error=1.668e-07
+first    metode=par    p=1 run=0 waktu=6.70685 ms error=1.668e-07
+first    metode=par    p=2 run=0 waktu=5.41582 ms error=1.668e-07
+warmup   metode=par    p=8 run=0 waktu=2.91806 ms error=1.668e-07
+warmup   metode=par    p=2 run=0 waktu=4.37637 ms error=1.668e-07
+warmup   metode=numpy  p=1 run=0 waktu=13.38034 ms error=2.535e-08
+warmup   metode=par    p=1 run=0 waktu=6.62142 ms error=1.668e-07
+warmup   metode=par    p=4 run=0 waktu=3.33529 ms error=1.668e-07
+run      metode=par    p=4 run=1 waktu=3.40646 ms error=1.668e-07
+run      metode=par    p=2 run=1 waktu=4.43798 ms error=1.668e-07
+run      metode=par    p=8 run=1 waktu=2.41629 ms error=1.668e-07
+run      metode=par    p=1 run=1 waktu=6.32633 ms error=1.668e-07
+run      metode=numpy  p=1 run=1 waktu=14.96363 ms error=2.535e-08
+run      metode=par    p=8 run=2 waktu=2.36433 ms error=1.668e-07
+run      metode=par    p=4 run=2 waktu=3.21217 ms error=1.668e-07
+run      metode=par    p=2 run=2 waktu=4.44381 ms error=1.668e-07
+run      metode=par    p=1 run=2 waktu=6.00958 ms error=1.668e-07
+run      metode=numpy  p=1 run=2 waktu=12.38577 ms error=2.535e-08
+run      metode=par    p=4 run=3 waktu=3.10687 ms error=1.668e-07
+run      metode=par    p=1 run=3 waktu=6.08847 ms error=1.668e-07
+run      metode=par    p=8 run=3 waktu=2.44743 ms error=1.668e-07
+run      metode=par    p=2 run=3 waktu=4.55937 ms error=1.668e-07
+run      metode=numpy  p=1 run=3 waktu=12.96377 ms error=2.535e-08
+run      metode=par    p=8 run=4 waktu=2.40059 ms error=1.668e-07
+run      metode=numpy  p=1 run=4 waktu=13.43293 ms error=2.535e-08
+run      metode=par    p=2 run=4 waktu=4.35167 ms error=1.668e-07
+run      metode=par    p=4 run=4 waktu=3.19581 ms error=1.668e-07
+run      metode=par    p=1 run=4 waktu=6.47648 ms error=1.668e-07
+run      metode=numpy  p=1 run=5 waktu=13.88317 ms error=2.535e-08
+run      metode=par    p=8 run=5 waktu=3.02557 ms error=1.668e-07
+run      metode=par    p=1 run=5 waktu=6.36844 ms error=1.668e-07
+run      metode=par    p=4 run=5 waktu=3.09797 ms error=1.668e-07
+run      metode=par    p=2 run=5 waktu=4.32419 ms error=1.668e-07
+LOLOS batch 1000000
+
+============================================================
+Operasi: corr
+Jumlah sampel: 1000000
+============================================================
+first    metode=par    p=4 run=0 waktu=35.15641 ms error=1.950e-07
+first    metode=par    p=8 run=0 waktu=20.28224 ms error=1.950e-07
+first    metode=par    p=2 run=0 waktu=68.29897 ms error=1.950e-07
+first    metode=loop   p=1 run=0 waktu=115.19648 ms error=1.950e-07
+first    metode=par    p=1 run=0 waktu=138.84624 ms error=1.950e-07
+first    metode=numpy  p=1 run=0 waktu=28.46198 ms error=8.290e-08
+warmup   metode=par    p=8 run=0 waktu=26.35921 ms error=1.950e-07
+warmup   metode=numpy  p=1 run=0 waktu=27.57636 ms error=8.290e-08
+warmup   metode=loop   p=1 run=0 waktu=114.23448 ms error=1.950e-07
+warmup   metode=par    p=2 run=0 waktu=70.75494 ms error=1.950e-07
+warmup   metode=par    p=1 run=0 waktu=141.36353 ms error=1.950e-07
+warmup   metode=par    p=4 run=0 waktu=38.36720 ms error=1.950e-07
+run      metode=numpy  p=1 run=1 waktu=27.25806 ms error=8.290e-08
+run      metode=par    p=8 run=1 waktu=25.00595 ms error=1.950e-07
+run      metode=par    p=2 run=1 waktu=68.94658 ms error=1.950e-07
+run      metode=par    p=4 run=1 waktu=35.09700 ms error=1.950e-07
+run      metode=loop   p=1 run=1 waktu=115.28146 ms error=1.950e-07
+run      metode=par    p=1 run=1 waktu=137.83169 ms error=1.950e-07
+run      metode=loop   p=1 run=2 waktu=114.92633 ms error=1.950e-07
+run      metode=par    p=4 run=2 waktu=35.30062 ms error=1.950e-07
+run      metode=par    p=8 run=2 waktu=26.75214 ms error=1.950e-07
+run      metode=par    p=1 run=2 waktu=140.29300 ms error=1.950e-07
+run      metode=par    p=2 run=2 waktu=69.73894 ms error=1.950e-07
+run      metode=numpy  p=1 run=2 waktu=28.04006 ms error=8.290e-08
+run      metode=par    p=4 run=3 waktu=36.57600 ms error=1.950e-07
+run      metode=par    p=2 run=3 waktu=68.85709 ms error=1.950e-07
+run      metode=par    p=1 run=3 waktu=135.16827 ms error=1.950e-07
+run      metode=par    p=8 run=3 waktu=19.65856 ms error=1.950e-07
+run      metode=numpy  p=1 run=3 waktu=27.09065 ms error=8.290e-08
+run      metode=loop   p=1 run=3 waktu=113.84130 ms error=1.950e-07
+run      metode=par    p=8 run=4 waktu=32.36274 ms error=1.950e-07
+run      metode=numpy  p=1 run=4 waktu=27.37007 ms error=8.290e-08
+run      metode=par    p=2 run=4 waktu=68.69982 ms error=1.950e-07
+run      metode=par    p=1 run=4 waktu=135.82008 ms error=1.950e-07
+run      metode=par    p=4 run=4 waktu=39.00579 ms error=1.950e-07
+run      metode=loop   p=1 run=4 waktu=114.36499 ms error=1.950e-07
+run      metode=par    p=8 run=5 waktu=33.11894 ms error=1.950e-07
+run      metode=par    p=4 run=5 waktu=34.84548 ms error=1.950e-07
+run      metode=par    p=1 run=5 waktu=137.30834 ms error=1.950e-07
+run      metode=numpy  p=1 run=5 waktu=27.64314 ms error=8.290e-08
+run      metode=loop   p=1 run=5 waktu=116.57421 ms error=1.950e-07
+run      metode=par    p=2 run=5 waktu=69.40282 ms error=1.950e-07
+LOLOS corr 1000000
+
+============================================================
+Operasi: fft
+Jumlah sampel: 10000000
+============================================================
+first    metode=par    p=4 run=0 waktu=243.43790 ms error=2.011e-07
+first    metode=par    p=2 run=0 waktu=174.29222 ms error=2.011e-07
+first    metode=par    p=1 run=0 waktu=201.15298 ms error=2.011e-07
+first    metode=par    p=8 run=0 waktu=202.81924 ms error=2.011e-07
+first    metode=numpy  p=1 run=0 waktu=677.25890 ms error=2.525e-08
+warmup   metode=par    p=2 run=0 waktu=224.13322 ms error=2.011e-07
+warmup   metode=par    p=1 run=0 waktu=176.36852 ms error=2.011e-07
+warmup   metode=numpy  p=1 run=0 waktu=579.91646 ms error=2.525e-08
+warmup   metode=par    p=4 run=0 waktu=195.74429 ms error=2.011e-07
+warmup   metode=par    p=8 run=0 waktu=194.75936 ms error=2.011e-07
+run      metode=numpy  p=1 run=1 waktu=431.34326 ms error=2.525e-08
+run      metode=par    p=4 run=1 waktu=211.75490 ms error=2.011e-07
+run      metode=par    p=8 run=1 waktu=198.45692 ms error=2.011e-07
+run      metode=par    p=2 run=1 waktu=194.98294 ms error=2.011e-07
+run      metode=par    p=1 run=1 waktu=189.89500 ms error=2.011e-07
+run      metode=par    p=1 run=2 waktu=193.78682 ms error=2.011e-07
+run      metode=par    p=2 run=2 waktu=188.50962 ms error=2.011e-07
+run      metode=par    p=4 run=2 waktu=169.76410 ms error=2.011e-07
+run      metode=par    p=8 run=2 waktu=195.71873 ms error=2.011e-07
+run      metode=numpy  p=1 run=2 waktu=476.14141 ms error=2.525e-08
+run      metode=par    p=8 run=3 waktu=176.96100 ms error=2.011e-07
+run      metode=par    p=4 run=3 waktu=158.63840 ms error=2.011e-07
+run      metode=par    p=2 run=3 waktu=194.13367 ms error=2.011e-07
+run      metode=par    p=1 run=3 waktu=194.80302 ms error=2.011e-07
+run      metode=numpy  p=1 run=3 waktu=434.62601 ms error=2.525e-08
+run      metode=par    p=8 run=4 waktu=182.38208 ms error=2.011e-07
+run      metode=par    p=1 run=4 waktu=195.10390 ms error=2.011e-07
+run      metode=par    p=2 run=4 waktu=199.33002 ms error=2.011e-07
+run      metode=par    p=4 run=4 waktu=197.81451 ms error=2.011e-07
+run      metode=numpy  p=1 run=4 waktu=538.87158 ms error=2.525e-08
+run      metode=numpy  p=1 run=5 waktu=364.13874 ms error=2.525e-08
+run      metode=par    p=1 run=5 waktu=171.25315 ms error=2.011e-07
+run      metode=par    p=2 run=5 waktu=193.58179 ms error=2.011e-07
+run      metode=par    p=8 run=5 waktu=168.63494 ms error=2.011e-07
+run      metode=par    p=4 run=5 waktu=172.17409 ms error=2.011e-07
+LOLOS fft 10000000
+
+============================================================
+Operasi: batch
+Jumlah sampel: 10000000
+============================================================
+first    metode=numpy  p=1 run=0 waktu=280.97301 ms error=2.534e-08
+first    metode=par    p=4 run=0 waktu=66.59322 ms error=1.837e-07
+first    metode=par    p=1 run=0 waktu=101.60217 ms error=1.837e-07
+first    metode=par    p=2 run=0 waktu=84.71064 ms error=1.837e-07
+first    metode=par    p=8 run=0 waktu=63.13881 ms error=1.837e-07
+warmup   metode=par    p=2 run=0 waktu=76.95245 ms error=1.837e-07
+warmup   metode=par    p=4 run=0 waktu=62.97930 ms error=1.837e-07
+warmup   metode=par    p=8 run=0 waktu=65.55680 ms error=1.837e-07
+warmup   metode=numpy  p=1 run=0 waktu=306.53324 ms error=2.534e-08
+warmup   metode=par    p=1 run=0 waktu=108.05926 ms error=1.837e-07
+run      metode=par    p=1 run=1 waktu=104.30464 ms error=1.837e-07
+run      metode=par    p=4 run=1 waktu=58.72499 ms error=1.837e-07
+run      metode=numpy  p=1 run=1 waktu=321.94873 ms error=2.534e-08
+run      metode=par    p=8 run=1 waktu=63.94659 ms error=1.837e-07
+run      metode=par    p=2 run=1 waktu=71.19434 ms error=1.837e-07
+run      metode=par    p=8 run=2 waktu=61.67466 ms error=1.837e-07
+run      metode=par    p=2 run=2 waktu=71.54570 ms error=1.837e-07
+run      metode=par    p=4 run=2 waktu=56.29516 ms error=1.837e-07
+run      metode=par    p=1 run=2 waktu=103.11882 ms error=1.837e-07
+run      metode=numpy  p=1 run=2 waktu=231.51035 ms error=2.534e-08
+run      metode=par    p=1 run=3 waktu=102.22657 ms error=1.837e-07
+run      metode=par    p=2 run=3 waktu=70.96712 ms error=1.837e-07
+run      metode=numpy  p=1 run=3 waktu=385.67114 ms error=2.534e-08
+run      metode=par    p=8 run=3 waktu=61.34856 ms error=1.837e-07
+run      metode=par    p=4 run=3 waktu=57.78256 ms error=1.837e-07
+run      metode=par    p=4 run=4 waktu=59.42130 ms error=1.837e-07
+run      metode=par    p=8 run=4 waktu=60.27470 ms error=1.837e-07
+run      metode=numpy  p=1 run=4 waktu=235.42520 ms error=2.534e-08
+run      metode=par    p=1 run=4 waktu=105.44969 ms error=1.837e-07
+run      metode=par    p=2 run=4 waktu=73.69483 ms error=1.837e-07
+run      metode=par    p=2 run=5 waktu=73.35709 ms error=1.837e-07
+run      metode=numpy  p=1 run=5 waktu=241.45187 ms error=2.534e-08
+run      metode=par    p=1 run=5 waktu=105.55109 ms error=1.837e-07
+run      metode=par    p=4 run=5 waktu=59.80785 ms error=1.837e-07
+run      metode=par    p=8 run=5 waktu=63.80998 ms error=1.837e-07
+LOLOS batch 10000000
+
+============================================================
+Operasi: corr
+Jumlah sampel: 10000000
+============================================================
+first    metode=numpy  p=1 run=0 waktu=286.88626 ms error=8.281e-08
+first    metode=par    p=8 run=0 waktu=225.77299 ms error=1.949e-07
+first    metode=par    p=2 run=0 waktu=691.90792 ms error=1.949e-07
+first    metode=par    p=1 run=0 waktu=1459.22324 ms error=1.949e-07
+first    metode=par    p=4 run=0 waktu=345.78872 ms error=1.949e-07
+first    metode=loop   p=1 run=0 waktu=1187.59781 ms error=1.949e-07
+warmup   metode=loop   p=1 run=0 waktu=1189.11703 ms error=1.949e-07
+warmup   metode=par    p=2 run=0 waktu=690.94111 ms error=1.949e-07
+warmup   metode=par    p=4 run=0 waktu=351.54376 ms error=1.949e-07
+warmup   metode=par    p=8 run=0 waktu=184.24021 ms error=1.949e-07
+warmup   metode=par    p=1 run=0 waktu=1387.58343 ms error=1.949e-07
+warmup   metode=numpy  p=1 run=0 waktu=303.99769 ms error=8.281e-08
+run      metode=par    p=4 run=1 waktu=346.45791 ms error=1.949e-07
+run      metode=loop   p=1 run=1 waktu=1183.59895 ms error=1.949e-07
+run      metode=par    p=1 run=1 waktu=1417.94749 ms error=1.949e-07
+run      metode=par    p=2 run=1 waktu=696.83318 ms error=1.949e-07
+run      metode=numpy  p=1 run=1 waktu=290.26096 ms error=8.281e-08
+run      metode=par    p=8 run=1 waktu=188.43875 ms error=1.949e-07
+run      metode=par    p=2 run=2 waktu=690.94559 ms error=1.949e-07
+run      metode=numpy  p=1 run=2 waktu=289.54129 ms error=8.281e-08
+run      metode=par    p=1 run=2 waktu=1402.83378 ms error=1.949e-07
+run      metode=par    p=4 run=2 waktu=349.35178 ms error=1.949e-07
+run      metode=par    p=8 run=2 waktu=232.06503 ms error=1.949e-07
+run      metode=loop   p=1 run=2 waktu=1204.12058 ms error=1.949e-07
+run      metode=par    p=4 run=3 waktu=349.64383 ms error=1.949e-07
+run      metode=loop   p=1 run=3 waktu=1198.79089 ms error=1.949e-07
+run      metode=par    p=2 run=3 waktu=698.94524 ms error=1.949e-07
+run      metode=par    p=8 run=3 waktu=190.54791 ms error=1.949e-07
+run      metode=numpy  p=1 run=3 waktu=283.29525 ms error=8.281e-08
+run      metode=par    p=1 run=3 waktu=1401.44980 ms error=1.949e-07
+run      metode=par    p=4 run=4 waktu=346.45276 ms error=1.949e-07
+run      metode=par    p=1 run=4 waktu=1385.79139 ms error=1.949e-07
+run      metode=loop   p=1 run=4 waktu=1189.78321 ms error=1.949e-07
+run      metode=par    p=8 run=4 waktu=186.20623 ms error=1.949e-07
+run      metode=numpy  p=1 run=4 waktu=290.41349 ms error=8.281e-08
+run      metode=par    p=2 run=4 waktu=714.33680 ms error=1.949e-07
+run      metode=numpy  p=1 run=5 waktu=293.88348 ms error=8.281e-08
+run      metode=par    p=2 run=5 waktu=690.94927 ms error=1.949e-07
+run      metode=par    p=8 run=5 waktu=195.70095 ms error=1.949e-07
+run      metode=par    p=4 run=5 waktu=362.44848 ms error=1.949e-07
+run      metode=par    p=1 run=5 waktu=1380.18879 ms error=1.949e-07
+run      metode=loop   p=1 run=5 waktu=1174.81400 ms error=1.949e-07
+LOLOS corr 10000000
+============================================================
+EKSPERIMEN SELESAI
+Hasil: results/final/cpu.csv
+============================================================
