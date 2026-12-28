@@ -1,0 +1,127 @@
+fft total Rentang titik impas: 10000 100000
+fft kernel Rentang titik impas: 10000 100000
+batch total Rentang titik impas: 1000000 10000000
+batch kernel Rentang titik impas: 10000 100000
+corr total GPU unggul sejak ukuran terkecil.
+corr kernel GPU unggul sejak ukuran terkecil.
+
+============================================================
+HASIL ANALISIS
+============================================================
+Jumlah run: 380
+Error maksimum: 5.107477888172072e-07
+
+   op        N        seq  best_p        cpu     total    kernel  ratio_total  ratio_kernel
+  fft    10000   0.152115       2   0.080875  0.458406  0.194842     0.176427      0.415080
+  fft   100000   1.624787       2   0.879480  0.709484  0.156185     1.239605      5.631015
+  fft  1000000  36.157661       4  11.962778  4.602663  0.453939     2.599099     26.353272
+  fft 10000000 434.626010       4 172.174091 53.762738  2.869801     3.202480     59.995132
+batch    10000   0.090447       2   0.102979  0.381220  0.117629     0.270130      0.875456
+batch   100000   0.872907       8   0.407736  0.672092  0.150061     0.606667      2.717135
+batch  1000000  13.432930       8   2.416288  4.652096  0.456098     0.519398      5.297739
+batch 10000000 241.451866       4  58.724986 53.516786  2.769106     1.097319     21.207200
+ corr    10000   0.280613       2   1.314936  0.807837  0.436460     1.627724      3.012730
+ corr   100000   2.723223       8   4.199905  1.184915  0.470664     3.544478      8.923361
+ corr  1000000  27.370070       8  26.752140  5.100008  1.297079     5.245509     20.624912
+ corr 10000000 290.260963       8 190.547910 62.763430 11.707493     3.035970     16.275723
+
+------------------------------------------------------------
+Operasi FFT N = 10,000
+CPU terbaik: 2 thread
+CPU: 0.08087 ms
+GPU total: 0.45841 ms
+GPU kernel: 0.19484 ms
+CPU lebih cepat 5.668 kali.
+
+------------------------------------------------------------
+Operasi FFT N = 100,000
+CPU terbaik: 2 thread
+CPU: 0.87948 ms
+GPU total: 0.70948 ms
+GPU kernel: 0.15618 ms
+GPU total lebih cepat 1.240 kali.
+
+------------------------------------------------------------
+Operasi FFT N = 1,000,000
+CPU terbaik: 4 thread
+CPU: 11.96278 ms
+GPU total: 4.60266 ms
+GPU kernel: 0.45394 ms
+GPU total lebih cepat 2.599 kali.
+
+------------------------------------------------------------
+Operasi FFT N = 10,000,000
+CPU terbaik: 4 thread
+CPU: 172.17409 ms
+GPU total: 53.76274 ms
+GPU kernel: 2.86980 ms
+GPU total lebih cepat 3.202 kali.
+
+------------------------------------------------------------
+Operasi BATCH N = 10,000
+CPU terbaik: 2 thread
+CPU: 0.10298 ms
+GPU total: 0.38122 ms
+GPU kernel: 0.11763 ms
+CPU lebih cepat 3.702 kali.
+
+------------------------------------------------------------
+Operasi BATCH N = 100,000
+CPU terbaik: 8 thread
+CPU: 0.40774 ms
+GPU total: 0.67209 ms
+GPU kernel: 0.15006 ms
+CPU lebih cepat 1.648 kali.
+Kernel GPU lebih cepat, tetapi keunggulannya hilang ketika seluruh proses dihitung.
+
+------------------------------------------------------------
+Operasi BATCH N = 1,000,000
+CPU terbaik: 8 thread
+CPU: 2.41629 ms
+GPU total: 4.65210 ms
+GPU kernel: 0.45610 ms
+CPU lebih cepat 1.925 kali.
+Kernel GPU lebih cepat, tetapi keunggulannya hilang ketika seluruh proses dihitung.
+
+------------------------------------------------------------
+Operasi BATCH N = 10,000,000
+CPU terbaik: 4 thread
+CPU: 58.72499 ms
+GPU total: 53.51679 ms
+GPU kernel: 2.76911 ms
+GPU total lebih cepat 1.097 kali.
+
+------------------------------------------------------------
+Operasi CORR N = 10,000
+CPU terbaik: 2 thread
+CPU: 1.31494 ms
+GPU total: 0.80784 ms
+GPU kernel: 0.43646 ms
+GPU total lebih cepat 1.628 kali.
+
+------------------------------------------------------------
+Operasi CORR N = 100,000
+CPU terbaik: 8 thread
+CPU: 4.19990 ms
+GPU total: 1.18492 ms
+GPU kernel: 0.47066 ms
+GPU total lebih cepat 3.544 kali.
+
+------------------------------------------------------------
+Operasi CORR N = 1,000,000
+CPU terbaik: 8 thread
+CPU: 26.75214 ms
+GPU total: 5.10001 ms
+GPU kernel: 1.29708 ms
+GPU total lebih cepat 5.246 kali.
+
+------------------------------------------------------------
+Operasi CORR N = 10,000,000
+CPU terbaik: 8 thread
+CPU: 190.54791 ms
+GPU total: 62.76343 ms
+GPU kernel: 11.70749 ms
+GPU total lebih cepat 3.036 kali.
+
+ANALISIS SELESAI
+Hasil tersimpan di: results/final
