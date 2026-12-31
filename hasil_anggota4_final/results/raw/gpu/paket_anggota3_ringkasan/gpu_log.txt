@@ -1,0 +1,16 @@
+RINGKASAN LOG GPU FINAL
+Sumber: gpu_final_fft.csv dan gpu_final_corr.csv.
+Dataset: final_npz. Statistik dari fase measured saja.
+Log ini diturunkan dari CSV, bukan rekaman konsol asli.
+
+fft N=10000 runs=5 total_ms=0.335879 h2d_ms=0.126464 kernel_ms=0.102528 d2h_ms=0.075648 max_error=1.97206278e-07
+fft N=100000 runs=5 total_ms=0.776186 h2d_ms=0.227616 kernel_ms=0.054656 d2h_ms=0.297536 max_error=2.47513204e-07
+fft N=1000000 runs=5 total_ms=4.819416 h2d_ms=2.459744 kernel_ms=0.246720 d2h_ms=2.068608 max_error=2.93275913e-07
+fft N=10000000 runs=5 total_ms=58.452825 h2d_ms=21.845472 kernel_ms=2.626720 d2h_ms=32.377342 max_error=2.95204892e-07
+correlation N=10000 runs=5 total_ms=0.334417 h2d_ms=0.183104 kernel_ms=0.071648 d2h_ms=0.059936 max_error=1.95597798e-07
+correlation N=100000 runs=5 total_ms=2.786948 h2d_ms=0.313472 kernel_ms=0.212384 d2h_ms=0.339136 max_error=1.94978417e-07
+correlation N=1000000 runs=5 total_ms=13.663529 h2d_ms=6.562912 kernel_ms=1.507232 d2h_ms=6.615232 max_error=1.93234625e-07
+correlation N=10000000 runs=5 total_ms=67.864799 h2d_ms=21.660769 kernel_ms=14.926784 d2h_ms=30.984673 max_error=1.93387924e-07
+
+Fase tersedia: cold, warmup, measured.
+Input FFT: array a; korelasi: array b, templat b[1024:1152].
