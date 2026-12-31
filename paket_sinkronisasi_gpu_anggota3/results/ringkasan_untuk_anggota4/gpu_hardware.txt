@@ -1,0 +1,3 @@
+GPU: Tesla T4
+Sumber: kolom machine pada CSV final.
+Spesifikasi lengkap (driver, CUDA, CuPy, OS) belum disalin ke file ini. Gunakan results/gpu_environment.txt dari hasil_gpu_final.zip jika tersedia.
