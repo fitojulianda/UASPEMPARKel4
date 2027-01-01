@@ -1,0 +1,24 @@
+Timestamp          : 2026-12-26 17:21:35
+Host               : LAPTOP-IJO6QQSG
+OS                 : Windows-11-10.0.26200-SP0
+CPU (platform)     : Intel64 Family 6 Model 186 Stepping 2, GenuineIntel
+Core fisik         : 8
+Core logis         : 12
+RAM Total GiB      : 15.64
+Python             : 3.14.7
+GIL Enabled        : True
+Numba Threads      : 12
+
+--- Versi Pustaka ---
+numpy              : 2.5.5
+scipy              : 1.18.1
+numba              : 0.68.1
+psutil             : 7.2.2
+pandas             : 3.1.2
+matplotlib         : 3.11.2
+
+--- Kondisi Daya & Eksperimen ---
+Mode Daya Laptop   : Best Performance
+Status Charger     : Terpasang (Plugged in)
+Thermal Throttling : Tidak teramati
+BLAS Thread Lock   : OMP/OPENBLAS/MKL/BLIS/NUMEXPR_NUM_THREADS=1
